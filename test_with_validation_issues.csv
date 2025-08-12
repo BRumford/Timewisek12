@@ -1,0 +1,4 @@
+employeeId,firstName,lastName,email,phoneNumber,address,department,position,employeeType,status
+490020,,Johnson,sarah.johnson@school.edu,555-0135,456 Oak St,Math,Teacher,teacher,active
+490021,Mike,,mike.davis@school.edu,555-0136,987 Pine Dr,,Teacher,teacher,active
+,Bob,Smith,bob.smith@school.edu,555-0137,123 Main St,Science,,teacher,active
